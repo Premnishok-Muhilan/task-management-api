@@ -265,7 +265,7 @@ curl -X POST http://localhost:8080/api/auth/register \
   }'
 ```
 
-✅ **You're ready to go!** Import the [Postman collection] to test all endpoints.
+
 
 ---
 
@@ -417,7 +417,7 @@ Response: 200 OK
 
 ### 📥 Postman Collection
 
-Import the complete test collection: [Download Postman Collection](docs/FINAL_CORRECTED_Postman_Collection.json)
+Import the complete test collection
 
 **Includes:**
 - ✅ 35 automated tests
@@ -576,11 +576,10 @@ authorizationService.requireProjectRole(
 
 ### Running Tests
 
-**Import Postman Collection:**
-1. Download [Postman Collection](docs/FINAL_CORRECTED_Postman_Collection.json)
-2. Import into Postman
-3. Set base URL variable: `http://localhost:8080`
-4. Run collection
+1. Import the postman collection into postman
+2. Set base URL variable: `http://localhost:8080`
+3. Run the collection
+
 
 **Expected Results:**
 ```
